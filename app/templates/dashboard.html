@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - Resume Matcher{% endblock %}
+
+{% block content %}
+<div class="max-w-7xl mx-auto py-6 sm:px-6 lg:px-8">
+    <div class="bg-white overflow-hidden shadow-sm sm:rounded-lg">
+        <div class="p-6">
+            <div class="flex justify-between items-center mb-6">
+                <h1 class="text-2xl font-bold text-gray-900">
+                    Welcome, {{ user }}!
+                </h1>
+                <a href="/auth/logout" 
+                   class="text-sm text-red-600 hover:text-red-800">
+                    Logout →
+                </a>
+            </div>
+            
+            <p class="text-gray-600 mb-4">
+                Upload resumes and match them with job descriptions using AI.
+            </p>
+            
+            <button hx-get="/upload-form" 
+                    hx-target="#content"
+                    hx-swap="innerHTML"
+                    class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">
+                Start Matching →
+            </button>
+            
+            <div id="content" class="mt-6"></div>
+        </div>
+    </div>
+</div>
+{% endblock %}

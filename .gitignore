@@ -1,0 +1,278 @@
+# ============================================
+# Terraform
+# ============================================
+# Local .terraform directories
+**/.terraform/
+*.terraform.lock.hcl
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Terraform plan files
+*.tfplan
+*.tfplan.json
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# Terragrunt
+*.terragrunt.lock
+
+# ============================================
+# Python / FastAPI
+# ============================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+pyproject.toml
+
+# virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+site/
+
+# mypy
+.mypy_cache/
+
+# ============================================
+# Docker
+# ============================================
+# Docker volumes
+**/volumes/
+**/.docker/
+
+# Docker Compose files (if you have local overrides)
+docker-compose.override.yml
+docker-compose.*.yml
+
+# ============================================
+# Jenkins
+# ============================================
+# Jenkins pipeline state
+.jenkins/
+*.jenkinsfile.backup
+
+# Jenkins local config
+jenkins-cli.jar
+.jenkins_home/
+
+# ============================================
+# GitHub Actions
+# ============================================
+# GitHub Action cache
+.github/cache/
+.actions/
+
+# ============================================
+# IDE and Editor files
+# ============================================
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# IntelliJ / PyCharm / JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+.sublime/
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+.*.swo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+.elisp
+.elc
+
+# ============================================
+# Operating System files
+# ============================================
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.lnk
+.AppleDouble
+.LSOverride
+Icon
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# Linux
+.directory
+*.orig
+*.bak
+*.old
+
+# ============================================
+# Logs and Databases
+# ============================================
+*.log
+*.sql
+*.sqlite
+*.db
+
+# ============================================
+# Secrets and Environment files
+# ============================================
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+
+# Credentials
+*.pem
+*.key
+*.crt
+*.p12
+secrets/
+credentials/
+
+# ============================================
+# Application specific
+# ============================================
+# Application cache
+.cache/
+tmp/
+temp/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# FastAPI specific
+*.pid
+
+# ============================================
+# Backup files
+# ============================================
+*.backup
+*.bak
+*.old
+*.orig
+*.tmp

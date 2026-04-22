@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Login - Resume Matcher{% endblock %}
+
+{% block content %}
+<div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-md w-full space-y-8">
+        <div>
+            <h2 class="mt-6 text-center text-3xl font-extrabold text-gray-900">
+                Resume Matcher
+            </h2>
+            <p class="mt-2 text-center text-sm text-gray-600">
+                Sign in to match candidates with AI
+            </p>
+        </div>
+        
+        <!-- Alpine.js state container -->
+        <div x-data="{ email: '', password: '', emailError: '' }" 
+             x-cloak
+             id="login-container"
+             hx-get="/auth/login-form"
+             hx-trigger="load"
+             hx-swap="outerHTML">
+            <!-- HTMX loads the form here -->
+            <div class="text-center text-gray-500">Loading...</div>
+        </div>
+    </div>
+</div>
+{% endblock %}
